@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>TEJANKIT PATIL — Digital Portfolio</title>
+
+<style>
+:root{
+  --royal:#1A73E8;
+  --royal-light:#4ea1ff;
+  --ice:#F5F7FA;
+  --muted:#6b7280;
+  --accent:#DCE9FF;
+}
+
+body{
+  margin:0;
+  font-family: Inter, Arial, sans-serif;
+  background:linear-gradient(180deg,#F4F7FB,#ffffff);
+  color:#0f1724;
+}
+
+.wrap{width:94%;max-width:1150px;margin:28px auto;}
+
+.top-title{
+  text-align:center;
+  text-transform:uppercase;
+  font-size:15px;
+  letter-spacing:2px;
+  color:var(--muted);
+  margin-bottom:18px;
+  font-weight:600;
+}
+
+/* HERO */
+.hero{
+  background:#fff;
+  padding:40px;
+  border-radius:14px;
+  box-shadow:0 12px 30px rgba(20,35,80,0.08);
+}
+
+.name{
+  font-size:34px;font-weight:800;color:var(--royal);
+  margin:0;text-transform:uppercase;
+}
+.role{font-size:15px;color:var(--muted);margin-bottom:12px}
+.lead{font-size:16px;margin-bottom:18px;color:#0b1220;}
+
+.cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px;}
+.btn{
+  padding:10px 16px;border-radius:10px;
+  background:linear-gradient(90deg,var(--royal), var(--royal-light));
+  color:white;font-weight:600;text-decoration:none;
+  box-shadow:0 8px 20px rgba(26,115,232,0.18);
+}
+.btn.alt{
+  background:#fff;border:1px solid var(--royal);
+  color:var(--royal);
+}
+
+/* Stats */
+.stats{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px;}
+.stat{
+  padding:12px 14px;border-radius:12px;
+  background:rgba(255,255,255,0.8);
+  border:1px solid rgba(10,20,50,0.05);
+  text-align:center;min-width:140px;
+}
+.num{font-size:20px;font-weight:800;color:var(--royal)}
+.lbl{font-size:13px;color:var(--muted)}
+
+/* CARD BLOCKS */
+section.card{
+  margin-top:20px;padding:18px;background:#fff;
+  border-radius:12px;box-shadow:0 12px 30px rgba(12,30,60,0.06);
+}
+
+/* Portfolio */
+.portfolio-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  gap:14px;margin-top:18px;
+}
+
+.tile{
+  padding:16px;
+  border-radius:12px;
+  background:#eef4ff;
+  border:1px solid rgba(20,40,80,0.08);
+  transition:0.25s;
+}
+.tile:hover{
+  transform:translateY(-4px);
+  background:#dce9ff;
+  border-color:#1A73E8;
+  box-shadow:0 8px 20px rgba(26,115,232,0.18);
+}
+.tile h4{
+  margin:0 0 6px 0;font-size:17px;font-weight:700;color:#0b172a;
+}
+.tile a{
+  text-decoration:none;color:#1A73E8;font-weight:600;font-size:14px;
+}
+
+/* Tabs */
+.tab-btn{
+  padding:10px 16px;background:#eef4ff;color:var(--royal);
+  border:none;font-weight:600;border-radius:8px;cursor:pointer;
+}
+.tab-btn.active{background:var(--royal);color:white;}
+.tab-content{margin-top:18px;}
+
+/* Experience cards */
+.exp-card{
+  padding:14px;border-radius:10px;background:#f8fbff;
+  border:1px solid rgba(20,40,80,0.05);margin-bottom:14px;
+}
+.exp-card h3{
+  margin:0;color:var(--royal);font-size:17px;font-weight:700;
+}
+
+/* Skills Bars */
+.skill-bar-box{margin-bottom:14px}
+.skill-label{font-weight:600;margin-bottom:6px;color:#1A73E8;}
+.skill-bar{
+  width:100%;height:10px;background:#e3edff;
+  border-radius:20px;overflow:hidden;
+}
+.skill-bar-fill{
+  height:100%;background:linear-gradient(90deg,var(--royal),var(--royal-light));
+  border-radius:20px;width:0;animation:fillSkill 1.6s forwards;
+}
+@keyframes fillSkill{
+  from{width:0;} to{width:var(--skill-level);}
+}
+
+/* Certifications */
+.cert-list li{
+  margin-bottom:10px;font-size:15px;color:#333;
+}
+
+/* Footer */
+footer{text-align:center;margin:30px 0;color:var(--muted)}
+</style>
+
+<script>
+function openTab(tab){
+  document.querySelectorAll(".tab-content").forEach(t=>t.style.display='none');
+  document.querySelectorAll(".tab-btn").forEach(b=>b.classList.remove('active'));
+  document.getElementById(tab).style.display='block';
+  event.target.classList.add('active');
+}
+</script>
+</head>
+
+<body>
+
+<div class="wrap">
+
+  <div class="top-title">WELCOME TO MY DIGITAL PORTFOLIO</div>
+
+  <!-- HERO -->
+  <div class="hero">
+      <h1 class="name">TEJANKIT PATIL</h1>
+      <div class="role">Marketing • Branding • Strategy • Communication</div>
+
+      <p class="lead">
+        I build marketing systems, campaigns, content and branding experiences
+        that help organisations grow with clarity and creativity.
+      </p>
+
+      <div class="cta-row">
+        <a class="btn" href="#portfolio">View Work</a>
+        <a class="btn alt" href="tel:8591343373">Call Me</a>
+        <a class="btn alt" href="mailto:tejankitp44@gmail.com">Email Me</a>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><div class="num">4+ Years</div><div class="lbl">Digital Experience</div></div>
+        <div class="stat"><div class="num">20+ Projects</div><div class="lbl">Campaigns & Content</div></div>
+        <div class="stat"><div class="num">10+ Events</div><div class="lbl">Managed</div></div>
+        <div class="stat"><div class="num">8+ Certs</div><div class="lbl">Marketing & Design</div></div>
+      </div>
+  </div>
+
+  <!-- PORTFOLIO -->
+  <section class="card" id="portfolio">
+    <h2>Portfolio</h2>
+
+    <div class="portfolio-grid">
+
+      <div class="tile">
+        <h4>Events Managed</h4>
+        <a href="https://drive.google.com/drive/folders/1kjblgLzS405gv_p-1DQ8eTkMPByyRq13?usp=drive_link" target="_blank">Open Folder →</a>
+      </div>
+
+      <div class="tile">
+        <h4>Brand Ad Videos</h4>
+        <a href="https://drive.google.com/drive/folders/1Twz_bdGzaDpCKj99V_x-FoXMyjiyImCV?usp=drive_link" target="_blank">Open Folder →</a>
+      </div>
+
+      <div class="tile">
+        <h4>Brand Unique Ideas</h4>
+        <a href="https://drive.google.com/drive/folders/1MejPwCw4oYkGWsSsItFQFa-6XUKKPNRK?usp=drive_link" target="_blank">Open Folder →</a>
+      </div>
+
+      <div class="tile">
+        <h4>Brochures / Flyers</h4>
+        <a href="https://drive.google.com/drive/folders/18sog52A2fMulh5yExKNrZOKAdf_uYKi-?usp=drive_link" target="_blank">Open Folder →</a>
+      </div>
+
+      <div class="tile">
+        <h4>Certifications</h4>
+        <a href="https://drive.google.com/drive/folders/1wt0bpDcot-wEX4_uB7yhBR2JjUOq7ehN?usp=drive_link" target="_blank">Open Folder →</a>
+      </div>
+
+      <div class="tile">
+        <h4>Reels</h4>
+        <a href="https://drive.google.com/drive/folders/18J3N9FBCHcwW5xaEn36Qb6GQTUd0iVgF?usp=drive_link" target="_blank">Open Folder →</a>
+      </div>
+
+      <div class="tile">
+        <h4>Social Media</h4>
+        <a href="https://drive.google.com/drive/folders/1Dl-qazdVnk-edg2bywhpU46BNv_-Vq1A?usp=drive_link" target="_blank">Open Folder →</a>
+      </div>
+
+      <div class="tile">
+        <h4>Study Projects</h4>
+        <a href="https://drive.google.com/drive/folders/1RydzHTYlKWQwY7DrF7K5_LKYthRwwsPf?usp=drive_link" target="_blank">Open Folder →</a>
+      </div>
+
+      <div class="tile">
+        <h4>LinkedIn</h4>
+        <a href="https://www.linkedin.com/in/knowntej/" target="_blank">Open Profile →</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="card" id="experience">
+    <h2>Experience & Skills</h2>
+
+    <div style="display:flex;gap:10px;margin-bottom:18px;">
+      <button class="tab-btn active" onclick="openTab('expTab')">Experience</button>
+      <button class="tab-btn" onclick="openTab('skillsTab')">Skills</button>
+      <button class="tab-btn" onclick="openTab('certTab')">Certifications</button>
+    </div>
+
+    <div id="expTab" class="tab-content">
+      <div class="exp-card">
+        <h3>Manager — Digital Marketing</h3>
+        <p class="muted">BFSI SSC India • 2024–Present</p>
+        <p>• Leading digital strategy, campaigns, SEO & content.<br>
+           • Managing branding, events & cross-functional teams.</p>
+      </div>
+
+      <div class="exp-card">
+        <h3>Digital Marketing Executive</h3>
+        <p class="muted">ThriveTribe • 2023</p>
+        <p>• Created content & social campaigns.<br>
+           • Executed promotions & analytics reporting.</p>
+      </div>
+
+      <div class="exp-card">
+        <h3>Digital Marketing Executive</h3>
+        <p class="muted">Caltech Instruments • 2020–2021</p>
+        <p>• Managed ads, SEO & website visibility.<br>
+           • Supported product marketing & branding.</p>
+      </div>
+
+      <div class="exp-card">
+        <h3>Brand Management Intern</h3>
+        <p class="muted">Exa Mobility • 2022</p>
+        <p>• Assisted BTL branding initiatives.<br>
+           • Managed content calendars & coordination.</p>
+      </div>
+    </div>
+
+    <!-- SKILLS -->
+    <div id="skillsTab" class="tab-content" style="display:none;">
+
+      <div class="skill-bar-box">
+        <div class="skill-label">Brand Strategy & Positioning</div>
+        <div class="skill-bar"><div class="skill-bar-fill" style="--skill-level:90%;"></div></div>
+      </div>
+
+      <div class="skill-bar-box">
+        <div class="skill-label">Campaign Planning & Creative Direction</div>
+        <div class="skill-bar"><div class="skill-bar-fill" style="--skill-level:88%;"></div></div>
+      </div>
+
+      <div class="skill-bar-box">
+        <div class="skill-label">Digital Advertising (Meta + Google)</div>
+        <div class="skill-bar"><div class="skill-bar-fill" style="--skill-level:80%;"></div></div>
+      </div>
+
+      <div class="skill-bar-box">
+        <div class="skill-label">Content Strategy</div>
+        <div class="skill-bar"><div class="skill-bar-fill" style="--skill-level:92%;"></div></div>
+      </div>
+
+      <div class="skill-bar-box">
+        <div class="skill-label">Social Media Growth</div>
+        <div class="skill-bar"><div class="skill-bar-fill" style="--skill-level:85%;"></div></div>
+      </div>
+
+      <div class="skill-bar-box">
+        <div class="skill-label">SEO & Analytics</div>
+        <div class="skill-bar"><div class="skill-bar-fill" style="--skill-level:75%;"></div></div>
+      </div>
+
+      <div class="skill-bar-box">
+        <div class="skill-label">Event Planning & Coordination</div>
+        <div class="skill-bar"><div class="skill-bar-fill" style="--skill-level:83%;"></div></div>
+      </div>
+
+      <div class="skill-bar-box">
+        <div class="skill-label">Stakeholder Management</div>
+        <div class="skill-bar"><div class="skill-bar-fill" style="--skill-level:88%;"></div></div>
+      </div>
+
+    </div>
+
+    <!-- CERTIFICATIONS -->
+    <div id="certTab" class="tab-content" style="display:none;">
+      <ul class="cert-list">
+        <li>Post Graduate Certification in Digital Marketing — IIDE</li>
+        <li>HubSpot Digital Marketing Certification</li>
+        <li>Google Digital Unlocked</li>
+        <li>Great Learning — Graphic Design</li>
+      </ul>
+    </div>
+  </section>
+
+  <section style="text-align:center;margin-top:16px;">
+    <a class="btn" href="mailto:tejankitp44@gmail.com">Let's Work Together</a>
+  </section>
+
+  <footer>© 2025 TEJANKIT PATIL • Built for creativity, brand growth & digital excellence.</footer>
+
+</div>
+</body>
+</html>
